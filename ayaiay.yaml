@@ -1,0 +1,40 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: behavioral-coach
+  version: 1.0.0
+  display_name: Behavioral Finance Coach
+  description: Behavioral Finance Coach gegen Market-Timing, Panikverkaeufe und FOMO. Nutzt Regeln, Checklisten und Pre-Commitments
+    fuer gelassenes Investieren. Fuehrt durch strukturierte Selbstreflexion zu einer persoenlichen Anlage-Policy. Schweizer
+    Kontext als Standard.
+  repository: https://github.com/philippfrenzel/behavioral-coach
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - behavioral-finance
+  - investing
+  - psychology
+  - fomo
+  - panic-selling
+  - swiss-finance
+spec:
+  skills:
+  - name: behavioral-coach
+    display_name: Behavioral Finance Coach
+    description: Behavioral Finance Coach gegen Market-Timing, Panikverkaeufe und FOMO. Nutzt Regeln, Checklisten und Pre-Commitments
+      fuer gelassenes Investieren. Fuehrt durch strukturierte Selbstreflexion zu einer persoenlichen Anlage-Policy. Schweizer
+      Kontext als Standard.
+    path: ./skills/SKILL.md
+    tags:
+    - behavioral-finance
+    - investieren
+    - psychologie
+  instructions:
+  - name: behavioral-finance-reference
+    display_name: Behavioral Finance Reference
+    description: Referenzdaten fuer Behavioral Finance Coach.
+    path: ./references/behavioral-finance-reference.md
+    tags:
+    - behavioral-finance
+    - investieren
